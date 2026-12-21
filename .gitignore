@@ -1,0 +1,23 @@
+# Entorno virtual
+venv/
+.venv/
+env/
+
+# Secretos y credenciales (no subir al repositorio)
+.env
+credenciales.json
+*credentials*.json
+*service_account*.json
+
+# Cache de Python y archivos del editor / SO
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Datos generados localmente y exportaciones
+datos_crudos/
+*.xlsx
+compra_nueva.csv

@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.git/
+.env
+credenciales.json
+*.json
+datos_crudos/
+*.xlsx
+*.csv
+docs/
