@@ -154,12 +154,14 @@ Si quieres probar la carga automática desde Drive:
 
 ## Capturas de pantalla
 
-<!-- Añade aquí tus capturas guardándolas en docs/ -->
-<!--
+### Panel principal
 ![Panel principal](docs/panel_principal.png)
-![Stock muerto y pedidos](docs/stock_muerto_pedidos.png)
+
+### Stock muerto y pedidos
+![Stock muerto y pedidos](docs/NOMBRE_EXACTO_TERCER_ARCHIVO.png)
+
+### Altas de piezas y proveedores
 ![Altas de piezas y proveedores](docs/altas.png)
--->
 
 ## Próximas mejoras en la hoja de ruta
 
