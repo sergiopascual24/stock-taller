@@ -23,21 +23,21 @@ Al pasarme al mundo de los datos quise construir un proyecto end-to-end útil de
 
 ```mermaid
 flowchart LR
-    A[CSV / Excel local] --> C[Validación y limpieza\nPython + pandas]
-    B[Google Drive\n1_Pendientes] --> C
-    C -->|OK| D[(PostgreSQL 16\nDocker)]
-    C -->|Error| E[Google Drive\n3_Errores]
-    C -->|Procesado| F[Google Drive\n2_Procesados]
-    D --> G[Consultas SQL\nLAG / DISTINCT ON]
-    G --> H[Panel Streamlit\nKPIs, Alertas y Altas]
-    H --> I[Pedido .xlsx\npor proveedor]
+    A[CSV / Excel local] --> C[Validación y limpieza<br/>Python + pandas]
+    B[Google Drive<br/>1_Pendientes] --> C
+    C -->|OK| D[(PostgreSQL 16\<br/>Docker)]
+    C -->|Error| E[Google Drive<br/>3_Errores]
+    C -->|Procesado| F[Google Drive<br/>2_Procesados]
+    D --> G[Consultas SQL<br/>LAG / DISTINCT ON]
+    G --> H[Panel Streamlit<br/>KPIs, Alertas y Altas]
+    H --> I[Pedido .xlsx<br/>por proveedor]
 ```
 
 ## Stack técnico
 
 | Capa | Tecnología |
 | :--- | :--- |
-| Lenguaje y ETL | Python, pandas, SQLAlchemy, psycopg2 |
+| Lenguaje y ETL | Python, pandas, SQLAlchemy, psycopg[binary] |
 | Base de datos | PostgreSQL 16 (en contenedor Docker con volumen persistente) |
 | Interfaz web | Streamlit |
 | Exportación / Lectura Excel | openpyxl |

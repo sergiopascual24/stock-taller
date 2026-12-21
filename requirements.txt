@@ -1,6 +1,6 @@
 pandas
 sqlalchemy
-psycopg2-binary
+psycopg[binary]
 streamlit
 openpyxl
 google-api-python-client
