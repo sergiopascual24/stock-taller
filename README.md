@@ -158,7 +158,7 @@ Si quieres probar la carga automática desde Drive:
 ![Panel principal](docs/panel_principal.png)
 
 ### Stock muerto y pedidos
-![Stock muerto y pedidos](docs/NOMBRE_EXACTO_TERCER_ARCHIVO.png)
+![Stock muerto y pedidos](docs/Nstock_muertos_y_pedidos.png)
 
 ### Altas de piezas y proveedores
 ![Altas de piezas y proveedores](docs/altas.png)
